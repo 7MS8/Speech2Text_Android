@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Speech2Text</string>
+
+    <string name="status_running">Läuft — der Button schwebt jetzt über allen Apps.\nAntippen startet/stoppt die Aufnahme, ziehen verschiebt ihn.</string>
+    <string name="status_missing">Noch nicht startklar. Es fehlt:</string>
+    <string name="perm_audio">Mikrofon-Zugriff</string>
+    <string name="perm_overlay">Über anderen Apps anzeigen</string>
+    <string name="perm_notif">Benachrichtigungen (für den Hintergrunddienst)</string>
+
+    <string name="action_grant">Berechtigungen einrichten</string>
+    <string name="action_restart">Overlay neu starten</string>
+    <string name="action_stop">Overlay stoppen</string>
+
+    <string name="notif_channel_name">Speech2Text Overlay</string>
+    <string name="notif_title">Speech2Text läuft</string>
+    <string name="notif_text">Sprache: %1$s — tippe auf den schwebenden Button, um aufzunehmen.</string>
+    <string name="notif_action_switch_to">Wechseln zu %1$s</string>
+
+    <string name="toast_no_speech">Nichts verstanden</string>
+    <string name="toast_copied">In Zwischenablage kopiert: %1$s</string>
+    <string name="toast_mic_missing">Mikrofon-Berechtigung fehlt</string>
+</resources>
